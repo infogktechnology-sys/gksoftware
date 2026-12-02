@@ -1,0 +1,11 @@
+# robots.txt for GK Software Technologies
+
+# Allow all search engines to crawl the site
+User-agent: *
+Disallow: /admin/
+Disallow: /login/
+Disallow: /private/
+Disallow: /cgi-bin/
+
+# Sitemap location
+Sitemap: https://www.gksoftwaretechnologies.com/sitemap.xml

@@ -1,0 +1,8 @@
+Note: Uncomment download syllabus
+  <!--<a href="javascript:void(0);"-->
+    <!--   class="text-link"-->
+    <!--   onclick="openDownloadForm('ai'); return false;">-->
+    <!--  <b>AI Syllabus Download Here</b> -->
+    <!--</a>-->
+ for AWS, DSC, ST,
+AI, DM in the itcourses.html to activate download syllabus.

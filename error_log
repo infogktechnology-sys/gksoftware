@@ -1,0 +1,6 @@
+[19-Nov-2026 07:00:57 UTC] PHP Parse error:  syntax error, unexpected identifier "course" in /home/gksoftware41/public_html/download-pdf.php on line 41
+[19-Nov-2026 07:00:59 UTC] PHP Parse error:  syntax error, unexpected identifier "course" in /home/gksoftware41/public_html/download-pdf.php on line 41
+[19-Nov-2026 07:04:35 UTC] PHP Parse error:  syntax error, unexpected identifier "course" in /home/gksoftware41/public_html/download-pdf.php on line 41
+[19-Nov-2026 07:04:42 UTC] PHP Parse error:  syntax error, unexpected identifier "course" in /home/gksoftware41/public_html/download-pdf.php on line 41
+[19-Nov-2026 07:30:28 UTC] PHP Parse error:  syntax error, unexpected single-quoted string "dutch", expecting "]" in /home/gksoftware41/public_html/download-pdf.php on line 63
+[19-Nov-2026 07:30:39 UTC] PHP Parse error:  syntax error, unexpected single-quoted string "dutch", expecting "]" in /home/gksoftware41/public_html/download-pdf.php on line 63
